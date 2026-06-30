@@ -54,7 +54,7 @@ Windows 10/11 x64 only · C# 7.3 · .NET Framework 4.8
 - No updates are planned. There's a chance I'll release some updates, but I dont promise it. 
 - Some websites may not work correctly or not work at all.
 
-- ### & fucking more
+### & fucking more
 
 - Do you think I'd remember and have time to write every little thing i did here?
 
